@@ -665,54 +665,56 @@
     #sobatTableWrap tr { grid-template-columns:repeat(2,1fr); }
   }
   /* TEMA DASHBOARD SIMPEL */
-#page-dashboard { background:#fafcfb; }
-#page-dashboard h1 { font-size:20px; font-weight:800; color:#0f172a; letter-spacing:-.4px; }
+#page-dashboard { background:linear-gradient(180deg,#f3faf6 0%,#e9f7f0 100%); }
+#page-dashboard h1 { font-size:20px; font-weight:800; color:#064e3b; letter-spacing:-.5px; }
+
+/* TEMA DASHBOARD SIMPEL */
+#page-dashboard { background:linear-gradient(180deg,#f3faf6 0%,#e9f7f0 100%); }
+#page-dashboard h1 { font-size:20px; font-weight:800; color:#064e3b; letter-spacing:-.5px; }
 
 /* Filter */
 #page-dashboard .dash-filters {
-  background:transparent; border:none; box-shadow:none; padding:0; margin-bottom:14px; gap:8px;
+  background:#fff; border:none; border-radius:18px; padding:10px; gap:6px;
+  margin-bottom:12px; box-shadow:0 4px 16px rgba(5,46,22,.08);
 }
 #page-dashboard .dash-filters label { display:none; }
 #page-dashboard .dash-filters select {
-  background:#fff; border:1px solid #e5ebe8; border-radius:12px; padding:10px 12px;
-  font-size:13px; color:#334155; min-width:0; flex:1 1 30%;
+  background:#fff; border:1.5px solid #cfeede; border-radius:14px; padding:9px 10px;
+  font-size:12px; color:#064e3b; min-width:0; flex:1 1 30%;
 }
 #page-dashboard .dash-filters button {
-  background:#fff; color:#334155; border:1px solid #e5ebe8; border-radius:12px; padding:10px 14px;
+  background:#d1fae5; color:#065f46; border:none; border-radius:14px; padding:10px 14px;
 }
 
 /* Kartu ringkasan */
-#page-dashboard .dash-summary { grid-template-columns:repeat(2,1fr); gap:10px; margin-bottom:14px; }
-#page-dashboard .dash-card,
-#page-dashboard .dash-card:first-child {
-  grid-column:auto; background:#fff; border:1px solid #eaf0ed; border-radius:16px;
-  box-shadow:none; padding:14px 16px;
+#page-dashboard .dash-summary { grid-template-columns:repeat(2,1fr); gap:10px; margin-bottom:12px; }
+#page-dashboard .dash-card {
+  background:#fff; border:none; border-radius:20px; padding:14px;
+  box-shadow:0 6px 18px rgba(5,46,22,.08);
 }
-#page-dashboard .dash-card .label,
-#page-dashboard .dash-card:first-child .label,
-#page-dashboard .dash-card.rs .label,
-#page-dashboard .dash-card.ptg .label {
-  display:flex; align-items:center; gap:7px; font-size:11px; font-weight:700;
-  letter-spacing:.3px; text-transform:none; color:#64748b; margin-bottom:8px;
+#page-dashboard .dash-card .label {
+  font-size:11px; font-weight:800; letter-spacing:.8px; text-transform:uppercase;
+  color:#047857; margin-bottom:6px;
 }
-#page-dashboard .dash-card .label::before {
-  content:""; width:8px; height:8px; border-radius:50%; background:#10b981; flex-shrink:0;
-}
-#page-dashboard .dash-card.rs .label::before { background:#06b6d4; }
-#page-dashboard .dash-card.ptg .label::before { background:#8b5cf6; }
-#page-dashboard .dash-card:nth-child(4) .label::before { background:#f59e0b; }
-#page-dashboard .dash-card .value,
-#page-dashboard .dash-card:first-child .value,
-#page-dashboard .dash-card.rs .value,
-#page-dashboard .dash-card.ptg .value {
-  font-size:18px; font-weight:800; color:#0f172a; letter-spacing:-.4px;
-}
+#page-dashboard .dash-card .value { font-size:18px; font-weight:800; color:#064e3b; letter-spacing:-.4px; }
+
+/* Warna per kartu */
+#page-dashboard .dash-card.rs .label  { color:#0891b2; }
+#page-dashboard .dash-card.rs .value  { color:#0e7490; }
+#page-dashboard .dash-card.ptg .label { color:#7c3aed; }
+#page-dashboard .dash-card.ptg .value { color:#6d28d9; }
+
+/* Kartu pertama: hijau gradient */
+#page-dashboard .dash-card:first-child { background:linear-gradient(135deg,#059669,#047857); }
+#page-dashboard .dash-card:first-child .label { color:#a7f3d0; }
+#page-dashboard .dash-card:first-child .value { color:#fff; font-size:22px; }
 
 /* Grafik */
 #page-dashboard .chart-box {
-  background:#fff; border:1px solid #eaf0ed; border-radius:16px; box-shadow:none; padding:16px; margin-bottom:12px;
+  background:#fff; border:none; border-radius:22px; padding:14px; margin-bottom:12px;
+  box-shadow:0 6px 20px rgba(5,46,22,.08);
 }
-#page-dashboard .chart-box h3 { font-size:13px; font-weight:700; color:#475569; margin-bottom:12px; letter-spacing:0; }
+#page-dashboard .chart-box h3 { font-size:14px; font-weight:800; color:#064e3b; margin-bottom:12px; letter-spacing:0; }
 #page-dashboard .chart-box .chart-wrap { height:240px; }
 
 @media (min-width:769px) {
